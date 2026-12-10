@@ -26,7 +26,7 @@ Também dedico tempo para aprender na prática criando projetos reais e document
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Enoque-Santos&show_icons=true&theme=tokyonight&count_private=true" />
   <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Enoque-Santos&layout=compact&theme=tokyonight&hide_border=false" />
 </p>
----
+
 
 ## 📌 Status Atual
 
