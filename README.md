@@ -21,11 +21,10 @@ Também dedico tempo para aprender na prática criando projetos reais e document
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
-
 ## 📊 Estatísticas do GitHub
 <p align="left">
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Enoque-Santos&show_icons=true&theme=tokyonight&count_private=true" />
-  <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Enoque-Santos&layout=compact&theme=tokyonight&hide_border=false" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Enoque-Santos&show_icons=true&theme=tokyonight&count_private=true" />
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Enoque-Santos&layout=compact&theme=tokyonight&hide_border=false" />
 </p>
 ---
 
